@@ -1,0 +1,7 @@
+{
+  "name": "reviewStatsForCompany",
+  "version": "1.0.0",
+  "dependencies": {
+    "mysql2": "^3.15.1"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "editOffer",
+  "version": "1.0.0",
+  "description": "Lambda function for companies to edit job offers",
+  "type": "module",
+  "dependencies": {
+    "mysql2": "^3.15.1"
+  }
+}
